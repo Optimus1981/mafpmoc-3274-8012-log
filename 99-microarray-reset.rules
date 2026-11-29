@@ -1,0 +1,2 @@
+# Udev-regel om USB autosuspend uit te schakelen voor Microarray 3274:8012
+ACTION=="add", SUBSYSTEM=="usb", ATTR{idVendor}=="3274", ATTR{idProduct}=="8012", TEST=="power/control", ATTR{power/control}="on"
