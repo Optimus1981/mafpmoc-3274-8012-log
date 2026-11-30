@@ -21,3 +21,7 @@ Bij het opstarten (`mafp_probe`) wordt de sensor herkend en het serienummer uitg
 
 ## Status
 * [ ] Testen met vervangende USB-vingerafdrukscanner om hardwaredefect uit te sluiten.
+
+## Gerelateerde documentatie in deze repository
+* [Lenovo Performance IR Camera - Dual-Boot & Howdy Setup](./lenovo-ir-camera-setup.md)
+* [Udev USB-autosuspend regel voor Microarray 3274:8012](./99-microarray-reset.rules)
